@@ -1,0 +1,106 @@
+{
+    "6.player_alpha_200_player_mcts_25.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 200,
+            "training_iteration": 82,
+            "avg_time_to_move": 0.16691505972244028,
+            "min_time_to_move": 0.0,
+            "max_time_to_move": 0.3128669261932373,
+            "wins": 19,
+            "piece_captures": 1.36
+        },
+        "player2": {
+            "name": "player_mcts",
+            "type": "MCTS",
+            "mcts_simulations": 25,
+            "training_iteration": null,
+            "avg_time_to_move": 1.0981085971568234,
+            "min_time_to_move": 0.20256710052490234,
+            "max_time_to_move": 2.5591683387756348,
+            "wins": 31,
+            "piece_captures": 1.34
+        },
+        "game": "pente",
+        "number_of_games": 50,
+        "total_duration(min)": 25.0,
+        "avg_number_of_turns": 22.22,
+        "avg_game_duration": 27.427203063964843,
+        "min_game_duration": 10.415119409561157,
+        "max_game_duration": 47.74437379837036,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 9,
+            "player_mcts": 15
+        }
+    },
+    "6.player_alpha_3000_player_mcts_25.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 3000,
+            "training_iteration": 82,
+            "avg_time_to_move": 1.6358542641234086,
+            "min_time_to_move": 0.14057326316833496,
+            "max_time_to_move": 2.7427358627319336,
+            "wins": 24
+        },
+        "player2": {
+            "name": "player_mcts",
+            "type": "MCTS",
+            "mcts_simulations": 25,
+            "training_iteration": null,
+            "avg_time_to_move": 1.118985441688428,
+            "min_time_to_move": 0.19893527030944824,
+            "max_time_to_move": 2.5523829460144043,
+            "wins": 26
+        },
+        "game": "pente",
+        "number_of_games": 50,
+        "total_duration(min)": 52.0,
+        "avg_number_of_turns": 21.74,
+        "avg_game_duration": 59.606773581504825,
+        "min_game_duration": 22.43780517578125,
+        "max_game_duration": 88.81936717033386,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 11,
+            "player_mcts": 12
+        }
+    },
+    "6.player_alpha_800_player_mcts_25.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 800,
+            "training_iteration": 82,
+            "avg_time_to_move": 0.4639793585687406,
+            "min_time_to_move": 0.02992987632751465,
+            "max_time_to_move": 0.8143310546875,
+            "wins": 24
+        },
+        "player2": {
+            "name": "player_mcts",
+            "type": "MCTS",
+            "mcts_simulations": 25,
+            "training_iteration": null,
+            "avg_time_to_move": 1.1179851214425158,
+            "min_time_to_move": 0.18215227127075195,
+            "max_time_to_move": 2.293259382247925,
+            "wins": 26
+        },
+        "game": "pente",
+        "number_of_games": 50,
+        "total_duration(min)": 33.0,
+        "avg_number_of_turns": 23.74,
+        "avg_game_duration": 36.65764616012573,
+        "min_game_duration": 14.807908535003662,
+        "max_game_duration": 63.354814529418945,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 13,
+            "player_mcts": 14
+        }
+    }
+}

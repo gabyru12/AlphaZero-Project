@@ -1,0 +1,38 @@
+{
+    "7.gabriel_best_model_vs_andre_best_model_gomoku.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 800,
+            "training_iteration": 83,
+            "avg_time_to_move": 0.3247110856048036,
+            "min_time_to_move": 0.025538206100463867,
+            "max_time_to_move": 0.6724457740783691,
+            "wins": 25,
+            "piece_captures": 0.0
+        },
+        "player2": {
+            "name": "player_alpha2",
+            "type": "AlphaZero",
+            "mcts_simulations": 800,
+            "training_iteration": 53,
+            "avg_time_to_move": 0.3225175403217324,
+            "min_time_to_move": 0.022858142852783203,
+            "max_time_to_move": 0.6716351509094238,
+            "wins": 25,
+            "piece_captures": 0.0
+        },
+        "game": "gomoku",
+        "number_of_games": 50,
+        "total_duration(min)": 25.0,
+        "avg_number_of_turns": 43.24,
+        "avg_game_duration": 27.842475008964538,
+        "min_game_duration": 5.913761854171753,
+        "max_game_duration": 57.747374296188354,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 12,
+            "player_alpha2": 12
+        }
+    }
+}

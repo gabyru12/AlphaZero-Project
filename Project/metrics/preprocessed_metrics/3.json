@@ -1,0 +1,70 @@
+{
+    "3.player_alpha_3000_player_alpha2_3000_1.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 3000,
+            "training_iteration": 82,
+            "avg_time_to_move": 1.3548228132821434,
+            "min_time_to_move": 0.13630414009094238,
+            "max_time_to_move": 2.2835099697113037,
+            "wins": 23
+        },
+        "player2": {
+            "name": "player_alpha2",
+            "type": "AlphaZero",
+            "mcts_simulations": 3000,
+            "training_iteration": 83,
+            "avg_time_to_move": 1.3545009024024035,
+            "min_time_to_move": 0.1396808624267578,
+            "max_time_to_move": 2.2430379390716553,
+            "wins": 27
+        },
+        "game": "pente",
+        "number_of_games": 50,
+        "total_duration(min)": 74.0,
+        "avg_number_of_turns": 32.14,
+        "avg_game_duration": 86.87735057353973,
+        "min_game_duration": 27.843514919281006,
+        "max_game_duration": 176.19253611564636,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 14,
+            "player_alpha2": 16
+        }
+    },
+    "3.player_alpha_3000_player_alpha2_3000_2.json": {
+        "player1": {
+            "name": "player_alpha",
+            "type": "AlphaZero",
+            "mcts_simulations": 3000,
+            "training_iteration": 82,
+            "avg_time_to_move": 2.411757727212248,
+            "min_time_to_move": 0.13462305068969727,
+            "max_time_to_move": 7.921400785446167,
+            "wins": 71
+        },
+        "player2": {
+            "name": "player_alpha2",
+            "type": "AlphaZero",
+            "mcts_simulations": 3000,
+            "training_iteration": 83,
+            "avg_time_to_move": 2.4765081715721484,
+            "min_time_to_move": 0.14031147956848145,
+            "max_time_to_move": 8.022449254989624,
+            "wins": 79
+        },
+        "game": "pente",
+        "number_of_games": 150,
+        "total_duration(min)": 347.0,
+        "avg_number_of_turns": 27.926666666666666,
+        "avg_game_duration": 135.8000845305125,
+        "min_game_duration": 39.385679960250854,
+        "max_game_duration": 310.3521535396576,
+        "draws": 0,
+        "games_won_starting_first": {
+            "player_alpha": 35,
+            "player_alpha2": 39
+        }
+    }
+}
